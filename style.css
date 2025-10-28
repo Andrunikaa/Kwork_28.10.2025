@@ -113,6 +113,9 @@ a.text {
   width: 630px;
   height: 870px;
 }
+.header__main-img-mob {
+  display: none;
+}
 .header__info-caption {
   font-weight: 600;
   font-size: 16px;
@@ -131,6 +134,19 @@ a.text {
   text-align: center;
   text-transform: uppercase;
   width: 100%;
+}
+.header__info-title-mob {
+  font-family: GNF;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 80px;
+  color: #373737;
+  line-height: 94%;
+  letter-spacing: -4%;
+  text-align: center;
+  text-transform: uppercase;
+  width: 100%;
+  display: none;
 }
 .header__info-description {
   font-family: GNF;
@@ -293,6 +309,9 @@ a.text {
   height: auto; /* Сохраняем пропорции */
   max-height: 1000px; /* Ограничиваем высоту */
   object-fit: cover; /* Обрезаем если нужно */
+}
+.reasons__image-mob {
+  display: none;
 }
 .question_1 {
   display: flex;
@@ -760,8 +779,11 @@ a.text {
   .header__info-title {
     font-size: 28px;
   }
+
   .header {
     padding: 0px;
+  }
+  .header__nav {
     padding-left: 20px;
   }
   .header__img {
@@ -770,23 +792,46 @@ a.text {
     justify-content: flex-end;
   }
   .header__main-img {
-    max-width: 375px;
+    display: none;
   }
-
+  .reasons__image-mob {
+    display: block;
+    width: 420px;
+  }
+  .reasons__image {
+    display: none;
+  }
+  .header__main-img-mob {
+    display: block;
+    height: 600px;
+    object-fit: cover; /* Обрезаем если нужно */
+    bottom: 0;
+    margin-right: 0px;
+    margin-top: 0px;
+  }
+  .reasons__text {
+    padding-left: 20px;
+  }
+  .how-it-works {
+    margin: 0px;
+  }
   .how-it-works__title {
-    font-size: 24px;
+    font-size: 40px;
   }
-
+  .how_container {
+    padding-left: 20px;
+  }
   .reasons__title {
     font-size: 36px;
   }
 
   .faq__question-text {
-    font-size: 18px;
+    font-size: 25px;
+    margin-bottom: 0;
   }
 
   .footer__title {
-    font-size: 36px;
+    font-size: 46px;
   }
 
   .appStore__button {
@@ -799,6 +844,9 @@ a.text {
 
   .step__text {
     font-size: 15px;
+  }
+  .rights {
+    text-align: right;
   }
 }
 
@@ -813,7 +861,16 @@ a.text {
     padding-left: 0;
     padding-right: 0;
   }
-
+  .header__content {
+    flex-direction: column;
+  }
+  .header__info-title-mob {
+    display: block;
+    font-size: 46px;
+  }
+  .header__info-title {
+    display: none;
+  }
   /* Улучшение читаемости текста */
   .header__info-description br,
   .how-it-works__title br,
